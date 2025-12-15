@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Contact — Humble Pack</title>
+    <meta name="description" content="Get a quote for custom printing from Humble Pack. Request a quote for bags, t-shirts, and cards." />
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="logo" href="index.html">Humble<span class="accent">Pack</span></a>
+            <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation">
+                <span class="hamburger"></span>
+            </button>
+            <div class="theme-toggle" role="group" aria-label="Color mode toggle">
+                <button class="theme-toggle-btn" data-theme="light" title="Light mode">☀️</button>
+                <button class="theme-toggle-btn" data-theme="dark" title="Dark mode">🌙</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <h1>Get a Quote</h1>
+                <p>Tell us about your printing project. We'll be in touch with a tailored quote.</p>
+            </div>
+        </section>
+
+        <section class="contact">
+            <div class="container">
+                <div class="contact-wrapper">
+                    <div class="contact-info">
+                        <h2>Let's Talk</h2>
+                        <p>Whether you need bags, t-shirts, cards, or something custom, we're ready to help.</p>
+                        <div class="info-item">
+                            <h3>Email</h3>
+                            <p><a href="mailto:hello@humblepack.com">hello@humblepack.com</a></p>
+                        </div>
+                        <div class="info-item">
+                            <h3>Phone</h3>
+                            <p><a href="tel:+1234567890">(123) 456-7890</a></p>
+                        </div>
+                        <div class="info-item">
+                            <h3>Turnaround</h3>
+                            <p>Most quotes within 2 hours<br/>Most projects within 5–14 days</p>
+                        </div>
+                    </div>
+
+                    <form id="contact-form" class="contact-form" novalidate>
+                        <h2>Request a Quote</h2>
+                        <div class="form-grid">
+                            <label class="field"><span>Name *</span><input type="text" name="name" required></label>
+                            <label class="field"><span>Email *</span><input type="email" name="email" required></label>
+                            <label class="field"><span>Product *</span>
+                                <select name="product" required>
+                                    <option value="">Choose a product</option>
+                                    <option value="bags">Bags</option>
+                                    <option value="tshirts">T‑Shirts</option>
+                                    <option value="cards">Cards</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </label>
+                            <label class="field"><span>Quantity</span><input type="text" name="quantity" placeholder="e.g., 100, 500, 1000+"></label>
+                            <label class="field full"><span>Project details *</span><textarea name="details" rows="5" placeholder="Tell us about your project, design ideas, colors, materials, timeline..."></textarea></label>
+                        </div>
+                        <div class="form-actions">
+                            <button type="submit" class="btn btn-primary">Send Request</button>
+                            <button type="reset" class="btn btn-outline">Reset</button>
+                        </div>
+                        <p id="form-message" class="form-message" role="status" aria-live="polite"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section class="faq-section">
+            <div class="container">
+                <h2>Common Questions</h2>
+                <div class="faq">
+                    <details>
+                        <summary>What's the minimum order?</summary>
+                        <p>We welcome small runs! Bags: 50+, T‑Shirts: 12+ (DTG) or 36+ (screen print), Cards: 250+. We're happy to discuss custom minimums.</p>
+                    </details>
+                    <details>
+                        <summary>How fast can you turn orders around?</summary>
+                        <p>Most projects ship within 5–14 days. Rush options available. We'll give you a timeline with your quote.</p>
+                    </details>
+                    <details>
+                        <summary>Do you offer design services?</summary>
+                        <p>Yes! We provide design consultation and can help refine artwork. Some revisions are included with quotes.</p>
+                    </details>
+                    <details>
+                        <summary>Are eco-friendly options available?</summary>
+                        <p>Absolutely. We offer organic cotton, jute, recycled paper, and other sustainable materials for all product lines.</p>
+                    </details>
+                    <details>
+                        <summary>Can I see a sample first?</summary>
+                        <p>We provide digital proofs before production. Physical samples available for larger orders.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>© <span id="year"></span> Humble Pack — Printing for bags, t‑shirts & cards</p>
+            <p class="small">Made with care • <a href="contact.html">Request a quote</a></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

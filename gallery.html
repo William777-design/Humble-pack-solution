@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Gallery — Humble Pack</title>
+    <meta name="description" content="View our recent printing projects for bags, t-shirts, and cards." />
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="logo" href="index.html">Humble<span class="accent">Pack</span></a>
+            <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation">
+                <span class="hamburger"></span>
+            </button>
+            <div class="theme-toggle" role="group" aria-label="Color mode toggle">
+                <button class="theme-toggle-btn" data-theme="light" title="Light mode">☀️</button>
+                <button class="theme-toggle-btn" data-theme="dark" title="Dark mode">🌙</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <h1>Our Work</h1>
+                <p>Recent printing projects that showcase our quality and creativity.</p>
+            </div>
+        </section>
+
+        <section class="gallery">
+            <div class="container">
+                <div class="gallery-grid-full">
+                    <figure class="gallery-item-full">
+                        <svg viewBox="0 0 300 200" class="img-placeholder-full" aria-hidden="true">
+                            <rect width="300" height="200" rx="8" fill="#fff" stroke="#ddd" stroke-width="2"/>
+                            <text x="150" y="100" text-anchor="middle" fill="#ccc" font-size="18">Custom Tote Bags</text>
+                        </svg>
+                        <figcaption>
+                            <h3>Custom Tote Bags</h3>
+                            <p>Canvas totes with full-color screen print for a local bookstore chain.</p>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="gallery-item-full">
+                        <svg viewBox="0 0 300 200" class="img-placeholder-full" aria-hidden="true">
+                            <rect width="300" height="200" rx="8" fill="#fff" stroke="#ddd" stroke-width="2"/>
+                            <text x="150" y="100" text-anchor="middle" fill="#ccc" font-size="18">Branded T‑Shirts</text>
+                        </svg>
+                        <figcaption>
+                            <h3>Branded T‑Shirts</h3>
+                            <p>Company apparel with heat-transferred logos for a tech startup.</p>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="gallery-item-full">
+                        <svg viewBox="0 0 300 200" class="img-placeholder-full" aria-hidden="true">
+                            <rect width="300" height="200" rx="8" fill="#fff" stroke="#ddd" stroke-width="2"/>
+                            <text x="150" y="100" text-anchor="middle" fill="#ccc" font-size="18">Business Cards</text>
+                        </svg>
+                        <figcaption>
+                            <h3>Premium Business Cards</h3>
+                            <p>Matte finish cards with spot UV detail for a design studio.</p>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="gallery-item-full">
+                        <svg viewBox="0 0 300 200" class="img-placeholder-full" aria-hidden="true">
+                            <rect width="300" height="200" rx="8" fill="#fff" stroke="#ddd" stroke-width="2"/>
+                            <text x="150" y="100" text-anchor="middle" fill="#ccc" font-size="18">Event Merchandise</text>
+                        </svg>
+                        <figcaption>
+                            <h3>Event Merchandise</h3>
+                            <p>Bulk DTG printing for a music festival — 500+ shirts.</p>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="gallery-item-full">
+                        <svg viewBox="0 0 300 200" class="img-placeholder-full" aria-hidden="true">
+                            <rect width="300" height="200" rx="8" fill="#fff" stroke="#ddd" stroke-width="2"/>
+                            <text x="150" y="100" text-anchor="middle" fill="#ccc" font-size="18">Eco-Friendly Bags</text>
+                        </svg>
+                        <figcaption>
+                            <h3>Eco-Friendly Bags</h3>
+                            <p>Jute and organic cotton bags for a sustainable lifestyle brand.</p>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="gallery-item-full">
+                        <svg viewBox="0 0 300 200" class="img-placeholder-full" aria-hidden="true">
+                            <rect width="300" height="200" rx="8" fill="#fff" stroke="#ddd" stroke-width="2"/>
+                            <text x="150" y="100" text-anchor="middle" fill="#ccc" font-size="18">Folded Cards</text>
+                        </svg>
+                        <figcaption>
+                            <h3>Folded Greeting Cards</h3>
+                            <p>Custom folded cards with embossed lettering for a boutique hotel.</p>
+                        </figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section">
+            <div class="container">
+                <h2>See your project here</h2>
+                <p>Let's create something amazing together.</p>
+                <a class="btn btn-primary" href="contact.html">Get a Quote</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>© <span id="year"></span> Humble Pack — Printing for bags, t‑shirts & cards</p>
+            <p class="small">Made with care • <a href="contact.html">Request a quote</a></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
